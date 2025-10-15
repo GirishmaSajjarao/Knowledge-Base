@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+langchain>=0.0.200
+openai
+chromadb
+pymupdf
+python-dotenv
+streamlit
+requests
